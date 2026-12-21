@@ -1,5 +1,7 @@
 # CodePath — Programming Course Platform
 
+**▶ Live Demo: [https://codepath-zeta-five.vercel.app](https://codepath-zeta-five.vercel.app)**
+
 An animated course platform (original design and content) in a calm deep
 theme: near-black background, thin grid lines, flat cards and one muted
 sage accent.
