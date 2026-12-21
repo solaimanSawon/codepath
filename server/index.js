@@ -10,7 +10,7 @@ const { COURSES, QUIZZES, allLessons } = require('./courses');
 const app = express();
 const PORT = process.env.PORT || 3000;
 const JWT_SECRET = process.env.JWT_SECRET || 'codepath-dev-secret-change-in-production';
-const DATA_FILE = process.env.DATA_FILE || path.join(__dirname, 'data.json');
+const DATA_FILE = process.env.DATA_FILE || (process.env.VERCEL ? '/tmp/data.json' : path.join(__dirname, 'data.json'));
 
 function seed() {
   const demo = {
