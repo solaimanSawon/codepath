@@ -160,6 +160,9 @@ export default function App() {
 
       <section className="hero" id="top">
         <div className="blob b1" /><div className="blob b2" /><div className="blob b3" />
+        <div className="stars" />
+        <div className="skyline" />
+        <div className="grid-floor" />
         <span className="float-badge fb1">⚛️ React</span>
         <span className="float-badge fb2">🟨 JavaScript</span>
         <span className="float-badge fb3">🐍 Python</span>
