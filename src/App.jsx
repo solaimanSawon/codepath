@@ -2,21 +2,21 @@ import { useEffect, useRef, useState } from 'react';
 
 const COURSES = [
   {
-    id: 'web', emoji: '🚀', color: 'linear-gradient(135deg,#6d28d9,#db2777)',
+    id: 'web', emoji: '🚀', color: 'linear-gradient(150deg,#1c1c22,#26262e)',
     title: 'Complete Web Development Bootcamp', batch: 'Batch 13',
     desc: 'HTML, CSS, JavaScript, React, Node, Express and PostgreSQL — zero to job-ready with 12 real projects.',
     weeks: '26 weeks', lessons: '420+ lessons', price: 6500, oldPrice: 12000, rating: '4.9',
     tags: ['React', 'Node.js', 'PostgreSQL', 'Projects'],
   },
   {
-    id: 'cse', emoji: '🧠', color: 'linear-gradient(135deg,#0369a1,#06b6d4)',
+    id: 'cse', emoji: '🧠', color: 'linear-gradient(150deg,#1a2027,#232b33)',
     title: 'CSE Fundamentals & Problem Solving', batch: 'Batch 05',
     desc: 'C, C++, data structures, algorithms and competitive programming foundation for university students.',
     weeks: '20 weeks', lessons: '310+ lessons', price: 5500, oldPrice: 9000, rating: '4.8',
     tags: ['C++', 'DSA', 'Algorithms', 'OOP'],
   },
   {
-    id: 'ai', emoji: '🤖', color: 'linear-gradient(135deg,#b45309,#f59e0b)',
+    id: 'ai', emoji: '🤖', color: 'linear-gradient(150deg,#211d18,#2c261e)',
     title: 'AI Engineering for Developers', batch: 'Batch 01',
     desc: 'Build AI agents, RAG apps and automation with modern LLM tools — for working developers.',
     weeks: '12 weeks', lessons: '180+ lessons', price: 9500, oldPrice: 16000, rating: '5.0',
