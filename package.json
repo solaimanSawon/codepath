@@ -1,0 +1,1 @@
+{"dependencies":{"express":"^5.1.0","react":"^19.1.0","react-dom":"^19.1.0"},"description":"CodePath - animated programming course website","devDependencies":{"@vitejs/plugin-react":"^5.0.0","vite":"^7.1.0"},"engines":{"node":">=18"},"name":"codepath","private":true,"scripts":{"build":"vite build","dev":"vite","start":"node server/index.js"},"type":"commonjs","version":"1.0.0"}
